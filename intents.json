@@ -1,0 +1,170 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "(?i)^(hi|hello|hey|good (morning|afternoon|evening))$",
+                "(?i)^hi there$",
+                "(?i)\\b(hi|hello|hey)\\b"
+            ],
+            "responses": [
+                "Hello! Welcome to Chef Anatolia 👨‍🍳\nBefore we start, what's your name?",
+                "Hi there! Welcome to Chef Anatolia.\nBefore we start, what's your name?",
+                "Hey! Welcome to Chef Anatolia — let’s get cooking. \nBefore we start, what's your name?"
+            ]
+        },
+        {
+            "tag": "user_name",
+            "patterns": [
+                "(?i)my name is (\\w+)",
+                "(?i)call me (\\w+)",
+                "(?i)i am (\\w+)"
+            ],
+            "responses": [
+                "Great to meet you, {name}!\nWhat ingredients do you have today?",
+                "Nice to meet you, {name}! 😊\nPlease tell me what ingredients you currently have.",
+                "Welcome {name}!\nLet me know which ingredients you have available."
+            ]
+        },
+        {
+            "tag": "ingredient_suggest",
+            "patterns": [
+                "(?i)i have .+",
+                "(?i)i also have .+",
+                "(?i)what can i cook with .+"
+            ],
+            "responses": [
+                "Great, {name}, based on what you have, here are some dishes you could try:",
+                "Nice ingredients, {name}! You can cook the following:",
+                "Thanks for sharing, {name}. Based on your ingredients, you can try:"
+            ]
+        },
+        {
+            "tag": "positive_feedback",
+            "patterns": [
+                "(?i)that sounds good",
+                "(?i)nice",
+                "(?i)okay",
+                "(?i)great"
+            ],
+            "responses": [
+                "Glad to hear that, {name}!\nIf you have more ingredients, feel free to tell me.",
+                "Happy you like the suggestions, {name}!\nYou can add more ingredients if you want.",
+                "Great! 😊\nLet me know if you have other ingredients to check, {name}."
+            ]
+        },
+        {
+            "tag": "smalltalk",
+            "patterns": [
+                "(?i)how are you",
+                "(?i)what's up",
+                "(?i)how's it going",
+                "(?i)how do you feel"
+            ],
+            "responses": [
+                "I'm doing great, {name}! Always happy to talk food 🍲",
+                "Feeling fantastic, {name}! What ingredients do you have?",
+                "All good here! What can I help you with today, {name}?"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "(?i)thank you",
+                "(?i)thanks",
+                "(?i)appreciate it"
+            ],
+            "responses": [
+                "You're very welcome, {name}! Happy to help.",
+                "Anytime, {name}! Let me know if you need more ideas.",
+                "Glad I could help, {name}! 😊"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "(?i)bye",
+                "(?i)goodbye",
+                "(?i)see you",
+                "(?i)bye bye"
+            ],
+            "responses": [
+                "Goodbye {name}! Hope you cook up something delicious today!",
+                "See you soon, {name}! Come back anytime.",
+                "Bye {name}! Hope you try something tasty today!"
+            ]
+        },
+        {
+            "tag": "confusion",
+            "patterns": [
+                ".*",
+                "(?i)i don't know",
+                "(?i)not sure"
+            ],
+            "responses": [
+                "Hmm… I didn’t quite understand that. Could you rephrase it?",
+                "I'm not sure what you mean, {name}. Try asking in another way?",
+                "Sorry {name}, Please tell me what ingredients you have."
+            ]
+        }
+    ],
+
+    "ingredient_recipes": {
+        "chicken": [
+            "chicken skewers (tavuk şiş)",
+            "chicken sauté (tavuk sote)",
+            "oven-baked chicken (fırında tavuk)",
+            "chicken soup (tavuk çorbası)",
+            "grilled chicken (ızgara tavuk)"
+        ],
+        "rice": [
+            "Turkish rice pilaf (pilav)",
+            "tomato rice (domatesli pilav)",
+            "rice with vermicelli (şehriyeli pilav)",
+            "rice with chickpeas (nohutlu pilav)",
+            "buttered rice (tereyağlı pilav)"
+        ],
+        "yogurt": [
+            "yogurt with cucumber (cacık)",
+            "yogurt soup (yayla çorbası)",
+            "thick yogurt dip (haydari)",
+            "yogurt sauce (yoğurtlu sos)",
+            "yogurt drink (ayran)"
+        ],
+        "egg": [
+            "scrambled eggs with tomatoes (menemen)",
+            "fried eggs (sahanda yumurta)",
+            "boiled eggs (haşlanmış yumurta)",
+            "omelette (omlet)",
+            "egg bread (yumurtalı ekmek)"
+        ],
+        "lentil": [
+            "lentil soup (mercimek çorbası)",
+            "lentil patties (mercimek köftesi)",
+            "green lentil stew (yeşil mercimek yemeği)",
+            "lentil salad (mercimek salatası)",
+            "Ezogelin soup (ezogelin çorbası)"
+        ],
+        "potato": [
+            "baked stuffed potato (kumpir)",
+            "fried potatoes (patates kızartması)",
+            "mashed potatoes (patates püresi)",
+            "potato stew (patates yemeği)",
+            "oven-baked potatoes (fırın patates)"
+        ],
+        "tomato": [
+            "tomato soup (domates çorbası)",
+            "scrambled eggs with tomatoes (menemen)",
+            "fried vegetables with tomato sauce (şakşuka)",
+            "tomato sauce (domates sosu)",
+            "shepherd salad (çoban salatası)"
+        ],
+        "onion": [
+            "sautéed onions (soğan kavurması)",
+            "onion soup (soğan çorbası)",
+            "stuffed eggplant in olive oil (imam bayıldı)",
+            "zucchini fritters (mücver)",
+            "leeks in olive oil (zeytinyağlı pırasa)"
+        ]
+    }
+}
